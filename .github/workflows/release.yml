@@ -105,6 +105,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          brew trust --cask leo-release/check/leo
           brew audit --cask --strict --online leo-release/check/leo
           brew install --cask leo-release/check/leo
 
@@ -140,4 +141,5 @@ jobs:
         if: always()
         run: |
           brew uninstall --cask --force leo-release/check/leo >/dev/null 2>&1 || true
+          brew untrust --cask leo-release/check/leo >/dev/null 2>&1 || true
           brew untap leo-release/check >/dev/null 2>&1 || true
