@@ -1,6 +1,6 @@
 # Leo
 <p align="center">
-  <img width="120" height="120" alt="Leo logo" src="assets/leo-icon.svg" />
+  <img width="250" alt="Leo logo" src="assets/leo-icon.svg" />
 </p>
 
 Leo is a command-line tool for running scripts as subcommands. In its simplest form, an executable
@@ -88,7 +88,7 @@ Leo looks in `LEO_PATH` first, then your workspaces, then your shell's `PATH`.
 
 Stealth Factory Make - #1
 
-<img width="100" height="100" alt="Stealth Factory logo" src="assets/stealth-factory-rounded.png" />
+<img width="75" alt="Stealth Factory logo" src="assets/stealth-factory-rounded.png" />
 
 ## License
 
