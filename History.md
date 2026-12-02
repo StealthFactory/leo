@@ -1,4 +1,9 @@
 
+v0.13.0 / 2026-12-01
+==================
+
+  * Align key-value columns in terminal output - new contributor alert!
+
 v0.12.1 / 2026-10-17
 ==================
 
