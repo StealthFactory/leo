@@ -4,7 +4,8 @@
 and filesystem state after every step of 710 scenarios (1,184 invocations on
 macOS). It was captured directly from the frozen implementation carried in
 release v0.11.0, before its removal. The source commit and tree ID are recorded
-in the file. The expected results were not generated from the Rust executable.
+in the file. The root help expectations include the current description.
+The expected results were not generated from the Rust executable.
 
 `tests/parity.py` runs the Rust CLI in disposable homes and compares it with
 these expectations. Only the temporary root, executable identity, and version

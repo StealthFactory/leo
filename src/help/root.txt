@@ -1,12 +1,14 @@
-Leo is a CLI sidekick that lets you scaffold and quickly create custom commands
-and run them through a unified interface. It's highly configurable and ships
-with a JSON data store accessible from the same interface.
+Leo
+
+Run scripts as subcommands.
+Save and query your own JSON data store.
+Copy values or files to clipboard.
 
 Usage:
   leo [command]
 
 Built-in commands:
-  clip        Copy a store value or path to the clipboard (macOS)
+  clip        Copy a store value or path to the clipboard
   config      Inspect and set up leo configuration
   generate    Scaffold a new external subcommand (leo-<name>) into a workspace
   store       Get, set, search, and delete values in the JSON store (alias: kv)

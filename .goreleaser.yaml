@@ -40,6 +40,8 @@ archives:
     name_template: "leo_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
     files:
       - README.md
+      - assets/leo-icon.svg
+      - assets/stealth-factory-rounded.png
       - LICENSE
       - THIRD_PARTY_NOTICES
 

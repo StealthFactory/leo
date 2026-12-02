@@ -1,4 +1,6 @@
-# Leo 🦁
+# Leo
+
+<img width="120" height="120" alt="Leo logo" src="assets/leo-icon.svg" />
 
 Leo is a command-line tool for running scripts as subcommands. In its simplest form, an executable
 named `leo-hello` in your `PATH` or in a Leo workspace runs as `leo hello`.
@@ -11,8 +13,6 @@ Use `leo kv` to save and query values in a local JSON file. On macOS,
 ```sh
 brew install --cask stealthfactory/leo/leo
 ```
-
-You can also grab a macOS binary from [GitHub Releases](https://github.com/StealthFactory/leo/releases).
 
 ## Usage
 
@@ -85,9 +85,9 @@ Leo looks in `LEO_PATH` first, then your workspaces, then your shell's `PATH`.
 - `make install` installs Leo in `~/.local/bin`.
 - See [Releasing](.github/RELEASING.md) for the release steps.
 
-Stealth Factory Make #1
+Stealth Factory Make - #1
 
-<img width="300" alt="Stealth Factory logo" src="https://github.com/user-attachments/assets/507399d5-2300-4550-9a0b-166d0a81a34a" />
+<img width="100" height="100" alt="Stealth Factory logo" src="assets/stealth-factory-rounded.png" />
 
 ## License
 

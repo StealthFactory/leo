@@ -314,10 +314,7 @@ fn help(command: &str, externals: &[External]) -> String {
     let end = text.find("\nFlags:").unwrap();
     let mut result = text[..start].to_owned();
     let builtins = [
-        (
-            "clip",
-            "Copy a store value or path to the clipboard (macOS)",
-        ),
+        ("clip", "Copy a store value or path to the clipboard"),
         ("config", "Inspect and set up leo configuration"),
         (
             "generate",
