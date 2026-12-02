@@ -1,6 +1,7 @@
 # Leo
-
-<img width="120" height="120" alt="Leo logo" src="assets/leo-icon.svg" />
+<p align="center">
+  <img width="120" height="120" alt="Leo logo" src="assets/leo-icon.svg" />
+</p>
 
 Leo is a command-line tool for running scripts as subcommands. In its simplest form, an executable
 named `leo-hello` in your `PATH` or in a Leo workspace runs as `leo hello`.
